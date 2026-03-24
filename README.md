@@ -1,36 +1,133 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pranav Kaushik Portfolio
+
+An interactive developer portfolio built with Next.js, React, TypeScript, and Three.js, featuring a built-in AI assistant powered by Groq.
+
+## Suggested Repository Name
+
+`pranav-kaushik-portfolio`
+
+## Suggested Repository Description
+
+Personal portfolio website for Pranav Kaushik with interactive UI, 3D background effects, project highlights, and a Groq-powered AI assistant.
+
+## Live Highlights
+
+- Interactive single-page portfolio experience
+- Built-in AI chat assistant for answering questions about Pranav's skills, projects, and experience
+- Animated UI with scroll reveals and dynamic effects
+- Three.js powered background visuals
+- Responsive layout for desktop and mobile
+- API route with request validation and basic rate limiting
+
+## Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Three.js
+- ESLint
+- Tailwind CSS tooling
+- Groq API
+
+## Project Structure
+
+```text
+app/
+  api/chat/route.ts     # AI chat API powered by Groq
+  layout.tsx            # Root layout
+  page.tsx              # Main portfolio page
+  globals.css           # Global styles
+public/                 # Static assets
+global.d.ts             # Global browser typings
+```
+
+## AI Assistant
+
+The portfolio includes a chat assistant exposed through:
+
+`POST /api/chat`
+
+It uses:
+
+- Groq Chat Completions API
+- `llama-3.3-70b-versatile`
+- Server-side prompt grounding with Pranav's profile information
+- Basic in-memory rate limiting
+
+## Environment Variables
+
+Create a `.env.local` file in the project root:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Available Scripts
 
-## Learn More
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Production Build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To create a production build:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+To start the production server:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Use Cases
+
+- Personal branding and portfolio showcase
+- Recruiter-friendly technical profile site
+- Interactive resume alternative
+- AI-assisted developer portfolio experience
+
+## Future Improvements
+
+- Resume download analytics
+- Contact form backend integration
+- Persistent conversation history
+- Better mobile chat UX
+- Theme refinement and content CMS support
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
+
+## Author
+
+Pranav Kaushik
+
+- Email: `pranavkaushik001@gmail.com`
+- GitHub: [pdk01](https://github.com/pdk01)
+- LinkedIn: [pranav-kaushikk](https://www.linkedin.com/in/pranav-kaushikk/)
