@@ -245,7 +245,7 @@ export default function Portfolio() {
 
   const contactLinks = [
     { icon: "📱", label: "+91 96544 99618", href: "tel:+919654499618" },
-    { icon: "📄", label: "View Resume", href: "https://tinyurl.com/pkaushik01" },
+    { icon: "📄", label: "View Resume", href: "https://tinyurl.com/pranavkaushik" },
     { icon: "💼", label: "LinkedIn", href: "https://www.linkedin.com/in/pranav-kaushikk/" },
     { icon: "🐙", label: "GitHub · pdk01", href: "https://github.com/pdk01" },
   ];
@@ -307,7 +307,7 @@ export default function Portfolio() {
           <TypingText color={C.accent} />
           <p style={{ color: C.muted, fontSize: "0.92rem", margin: "0.6rem 0 2rem", maxWidth: "540px" }}>Backend Software Engineer · GAP Inc. · Hyderabad · Open to relocation anywhere</p>
           <div style={{ display: "flex", gap: "0.9rem", flexWrap: "wrap" }}>
-            <a href="https://tinyurl.com/pkaushik01" target="_blank" style={{ padding: "12px 22px", background: "linear-gradient(135deg,#43e97b,#20bf6b)", color: "#0a0a0f", borderRadius: "10px", textDecoration: "none", fontWeight: 700, fontSize: "0.88rem", display: "inline-flex", alignItems: "center", gap: "6px" }}>⬇️ Download Resume</a>
+            <a href="https://tinyurl.com/pranavkaushik" target="_blank" style={{ padding: "12px 22px", background: "linear-gradient(135deg,#43e97b,#20bf6b)", color: "#0a0a0f", borderRadius: "10px", textDecoration: "none", fontWeight: 700, fontSize: "0.88rem", display: "inline-flex", alignItems: "center", gap: "6px" }}>⬇️ Download Resume</a>
             <a href="https://www.linkedin.com/in/pranav-kaushikk/" target="_blank" style={{ padding: "12px 22px", background: "transparent", color: C.text, border: `1px solid ${C.border}`, borderRadius: "10px", textDecoration: "none", fontWeight: 600, fontSize: "0.88rem" }}>💼 LinkedIn</a>
             <a href="https://github.com/pdk01" target="_blank" style={{ padding: "12px 22px", background: "transparent", color: C.text, border: `1px solid ${C.border}`, borderRadius: "10px", textDecoration: "none", fontWeight: 600, fontSize: "0.88rem" }}>🐙 GitHub</a>
           </div>
